@@ -1,0 +1,2 @@
+# NEET-Chemistry-Some-Basic-Concepts-of-Chemistry-MCQs-Hard-Level-Advanced-Numerical-Practice
+Challenge yourself with hard-level NEET MCQs from the Some Basic Concepts of Chemistry chapter. Practice advanced problems on the mole concept, stoichiometry, limiting reagent, concentration terms, empirical and molecular formulas, and percent yield to strengthen calculation accuracy and conceptual clarity.
